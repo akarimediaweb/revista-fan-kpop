@@ -1,0 +1,111 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "version": 3,
+  "settings": {
+    "appearanceTools": true,
+    "useRootPaddingAwareAlignments": true,
+    "color": {
+      "defaultPalette": false,
+      "defaultGradients": false,
+      "palette": [
+        { "name": "Negro Editorial", "slug": "ink", "color": "#0D0D12" },
+        { "name": "Blanco Puro", "slug": "canvas", "color": "#FFFFFF" },
+        { "name": "Superficie Suave", "slug": "surface", "color": "#F7F6FA" },
+        { "name": "Morado Revista Fan", "slug": "brand-purple", "color": "#A81CFF" },
+        { "name": "Rosa Neón Suave", "slug": "brand-pink", "color": "#F58BFF" },
+        { "name": "Lavanda Cápsula", "slug": "brand-lavender", "color": "#F3E5FF" },
+        { "name": "Gris Editorial", "slug": "muted", "color": "#5E5E6E" },
+        { "name": "Borde Sutil", "slug": "border", "color": "#E6E4EE" }
+      ],
+      "gradients": [
+        {
+          "name": "Degradado Revista Fan",
+          "slug": "rf-brand-gradient",
+          "gradient": "linear-gradient(135deg, #F58BFF 0%, #A81CFF 100%)"
+        }
+      ]
+    },
+    "typography": {
+      "defaultFontSizes": false,
+      "fontFamilies": [
+        {
+          "name": "Plus Jakarta Sans (Editorial)",
+          "slug": "heading",
+          "fontFamily": "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+        },
+        {
+          "name": "Inter (Lectura)",
+          "slug": "body",
+          "fontFamily": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+        }
+      ],
+      "fontSizes": [
+        { "name": "XS Cápsula", "slug": "xs", "size": "0.75rem" },
+        { "name": "SM Metadatos", "slug": "sm", "size": "0.875rem" },
+        { "name": "Base Lectura", "slug": "medium", "size": "1.05rem" },
+        { "name": "LG Subtítulo", "slug": "large", "size": "1.35rem" },
+        { "name": "XL Sección", "slug": "x-large", "size": "1.85rem" },
+        { "name": "2XL Portada", "slug": "xx-large", "size": "clamp(1.6rem, 3.5vw, 2.5rem)" }
+      ]
+    },
+    "layout": {
+      "contentSize": "1240px",
+      "wideSize": "1400px"
+    },
+    "spacing": {
+      "units": ["px", "em", "rem", "vh", "vw", "%"]
+    }
+  },
+  "styles": {
+    "color": {
+      "background": "var(--wp--preset--color--canvas)",
+      "text": "var(--wp--preset--color--ink)"
+    },
+    "typography": {
+      "fontFamily": "var(--wp--preset--font-family--body)",
+      "fontSize": "var(--wp--preset--font-size--medium)",
+      "lineHeight": "1.65"
+    },
+    "elements": {
+      "heading": {
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--heading)",
+          "fontWeight": "800",
+          "letterSpacing": "-0.025em",
+          "lineHeight": "1.15"
+        },
+        "color": {
+          "text": "var(--wp--preset--color--ink)"
+        }
+      },
+      "link": {
+        "color": {
+          "text": "var(--wp--preset--color--ink)"
+        },
+        ":hover": {
+          "color": {
+            "text": "var(--wp--preset--color--brand-purple)"
+          }
+        }
+      },
+      "button": {
+        "border": {
+          "radius": "9999px"
+        },
+        "color": {
+          "background": "var(--wp--preset--color--brand-purple)",
+          "text": "var(--wp--preset--color--canvas)"
+        },
+        "typography": {
+          "fontFamily": "var(--wp--preset--font-family--heading)",
+          "fontWeight": "700",
+          "fontSize": "0.85rem"
+        }
+      }
+    }
+  },
+  "templateParts": [
+    { "name": "header", "title": "Encabezado Liquid Glass", "area": "header" },
+    { "name": "footer", "title": "Pie de Página Editorial", "area": "footer" }
+  ]
+}

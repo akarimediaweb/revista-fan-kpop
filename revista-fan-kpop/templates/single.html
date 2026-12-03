@@ -1,0 +1,50 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","style":{"spacing":{"padding":{"top":"40px","bottom":"64px","left":"20px","right":"20px"}}},"layout":{"type":"constrained","contentSize":"820px"}} -->
+<main class="wp-block-group" style="padding-top:40px;padding-right:20px;padding-bottom:64px;padding-left:20px">
+	<!-- wp:post-terms {"term":"category","className":"rf-category-pills"} /-->
+
+	<!-- wp:post-title {"level":1,"style":{"typography":{"fontSize":"clamp(1.85rem, 4vw, 2.95rem)","fontWeight":"800","lineHeight":"1.15","letterSpacing":"-0.03em"},"spacing":{"margin":{"top":"14px","bottom":"22px"}}}} /-->
+
+	<!-- wp:group {"className":"rf-author-share-bar","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+	<div class="wp-block-group rf-author-share-bar">
+		<!-- wp:group {"className":"rf-author-meta","layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+		<div class="wp-block-group rf-author-meta">
+			<!-- wp:avatar {"size":40,"isLink":true} /-->
+			<!-- wp:group {"style":{"spacing":{"blockGap":"2px"}},"layout":{"type":"default"}} -->
+			<div class="wp-block-group">
+				<!-- wp:post-author-name {"isLink":true,"style":{"typography":{"fontWeight":"700","fontSize":"0.92rem"}}} /-->
+				<!-- wp:post-date {"style":{"color":{"text":"#5E5E6E"},"typography":{"fontSize":"0.78rem"}}} /-->
+			</div>
+			<!-- /wp:group -->
+		</div>
+		<!-- /wp:group -->
+
+		<!-- wp:html -->
+		<button type="button" class="rf-share-btn" data-rf-share aria-label="Copiar enlace de la nota">
+			<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+				<circle cx="18" cy="5" r="3"></circle>
+				<circle cx="6" cy="12" r="3"></circle>
+				<circle cx="18" cy="19" r="3"></circle>
+				<line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+				<line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+			</svg>
+			<span data-rf-share-label>Compartir</span>
+		</button>
+		<!-- /wp:html -->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:post-featured-image {"style":{"border":{"radius":"22px"},"spacing":{"margin":{"bottom":"36px"}}}} /-->
+
+	<!-- wp:post-content {"layout":{"type":"constrained","contentSize":"740px"}} /-->
+
+	<!-- wp:separator {"style":{"color":{"background":"#E6E4EE"},"spacing":{"margin":{"top":"48px","bottom":"28px"}}}} -->
+	<hr class="wp-block-separator has-text-color has-alpha-channel-opacity has-background" style="background-color:#E6E4EE;color:#E6E4EE;margin-top:48px;margin-bottom:28px"/>
+	<!-- /wp:separator -->
+
+	<!-- wp:post-terms {"term":"post_tag","className":"rf-category-pills"} /-->
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->
