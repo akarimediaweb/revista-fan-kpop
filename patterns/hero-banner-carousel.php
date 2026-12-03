@@ -17,16 +17,12 @@
 			<div class="wp-block-cover__inner-container">
 				<!-- wp:group {"layout":{"type":"constrained","contentSize":"620px","justifyContent":"left"}} -->
 				<div class="wp-block-group">
-					<!-- wp:paragraph {"style":{"color":{"background":"#A81CFF","text":"#FFFFFF"},"typography":{"fontSize":"0.68rem","fontWeight":"800","letterSpacing":"0.09em","textTransform":"uppercase"},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"11px","right":"11px"}},"border":{"radius":"9999px"}}} -->
-					<p class="has-text-color has-background" style="border-radius:9999px;color:#FFFFFF;background-color:#A81CFF;padding-top:4px;padding-right:11px;padding-bottom:4px;padding-left:11px;font-size:0.68rem;font-weight:800;letter-spacing:0.09em;text-transform:uppercase;display:inline-block">✦ Nueva Edición</p>
-					<!-- /wp:paragraph -->
-
-					<!-- wp:heading {"level":1,"style":{"color":{"text":"#FFFFFF"},"typography":{"fontSize":"clamp(1.35rem, 3.2vw, 2.25rem)","fontWeight":"800","lineHeight":"1.18"},"spacing":{"margin":{"top":"10px","bottom":"8px"}}}} -->
-					<h1 class="wp-block-heading has-text-color" style="color:#FFFFFF;margin-top:10px;margin-bottom:8px;font-size:clamp(1.35rem, 3.2vw, 2.25rem);font-weight:800;line-height:1.18">Nueva edición digital de Revista Fan K-pop</h1>
+					<!-- wp:heading {"level":1,"style":{"color":{"text":"#FFFFFF"},"typography":{"fontSize":"clamp(1.35rem, 3.2vw, 2.25rem)","fontWeight":"800","lineHeight":"1.18"},"spacing":{"margin":{"top":"0px","bottom":"6px"}}}} -->
+					<h1 class="wp-block-heading has-text-color" style="color:#FFFFFF;margin-top:0px;margin-bottom:6px;font-size:clamp(1.35rem, 3.2vw, 2.25rem);font-weight:800;line-height:1.18">Nueva edición digital de Revista Fan K-pop</h1>
 					<!-- /wp:heading -->
 
-					<!-- wp:paragraph {"style":{"color":{"text":"#EAE8F2"},"typography":{"fontSize":"0.88rem","lineHeight":"1.45"},"spacing":{"margin":{"bottom":"14px"}}}} -->
-					<p class="has-text-color" style="color:#EAE8F2;margin-bottom:14px;font-size:0.88rem;line-height:1.45">Entrevistas exclusivas, comebacks, BL y GL en un solo lugar.</p>
+					<!-- wp:paragraph {"style":{"color":{"text":"#EAE8F2"},"typography":{"fontSize":"0.88rem","lineHeight":"1.45"},"spacing":{"margin":{"bottom":"10px"}}}} -->
+					<p class="has-text-color" style="color:#EAE8F2;margin-bottom:10px;font-size:0.88rem;line-height:1.45">Entrevistas exclusivas, comebacks, BL y GL en un solo lugar.</p>
 					<!-- /wp:paragraph -->
 
 					<!-- wp:buttons -->
@@ -49,16 +45,12 @@
 			<div class="wp-block-cover__inner-container">
 				<!-- wp:group {"layout":{"type":"constrained","contentSize":"620px","justifyContent":"left"}} -->
 				<div class="wp-block-group">
-					<!-- wp:paragraph {"style":{"color":{"background":"#F58BFF","text":"#0D0D12"},"typography":{"fontSize":"0.68rem","fontWeight":"800","letterSpacing":"0.09em","textTransform":"uppercase"},"spacing":{"padding":{"top":"4px","bottom":"4px","left":"11px","right":"11px"}},"border":{"radius":"9999px"}}} -->
-					<p class="has-text-color has-background" style="border-radius:9999px;color:#0D0D12;background-color:#F58BFF;padding-top:4px;padding-right:11px;padding-bottom:4px;padding-left:11px;font-size:0.68rem;font-weight:800;letter-spacing:0.09em;text-transform:uppercase;display:inline-block">✦ Cobertura</p>
-					<!-- /wp:paragraph -->
-
-					<!-- wp:heading {"level":2,"style":{"color":{"text":"#FFFFFF"},"typography":{"fontSize":"clamp(1.35rem, 3.2vw, 2.25rem)","fontWeight":"800","lineHeight":"1.18"},"spacing":{"margin":{"top":"10px","bottom":"8px"}}}} -->
-					<h2 class="wp-block-heading has-text-color" style="color:#FFFFFF;margin-top:10px;margin-bottom:8px;font-size:clamp(1.35rem, 3.2vw, 2.25rem);font-weight:800;line-height:1.18">Giras y conciertos K-pop en Latinoamérica</h2>
+					<!-- wp:heading {"level":2,"style":{"color":{"text":"#FFFFFF"},"typography":{"fontSize":"clamp(1.35rem, 3.2vw, 2.25rem)","fontWeight":"800","lineHeight":"1.18"},"spacing":{"margin":{"top":"0px","bottom":"6px"}}}} -->
+					<h2 class="wp-block-heading has-text-color" style="color:#FFFFFF;margin-top:0px;margin-bottom:6px;font-size:clamp(1.35rem, 3.2vw, 2.25rem);font-weight:800;line-height:1.18">Giras y conciertos K-pop en Latinoamérica</h2>
 					<!-- /wp:heading -->
 
-					<!-- wp:paragraph {"style":{"color":{"text":"#EAE8F2"},"typography":{"fontSize":"0.88rem","lineHeight":"1.45"},"spacing":{"margin":{"bottom":"14px"}}}} -->
-					<p class="has-text-color" style="color:#EAE8F2;margin-bottom:14px;font-size:0.88rem;line-height:1.45">Fechas confirmadas, recintos y cobertura especial.</p>
+					<!-- wp:paragraph {"style":{"color":{"text":"#EAE8F2"},"typography":{"fontSize":"0.88rem","lineHeight":"1.45"},"spacing":{"margin":{"bottom":"10px"}}}} -->
+					<p class="has-text-color" style="color:#EAE8F2;margin-bottom:10px;font-size:0.88rem;line-height:1.45">Fechas confirmadas, recintos y cobertura especial.</p>
 					<!-- /wp:paragraph -->
 
 					<!-- wp:buttons -->
