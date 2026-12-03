@@ -1,0 +1,48 @@
+<!-- wp:group {"className":"rf-liquid-header","layout":{"type":"default"}} -->
+<div class="wp-block-group rf-liquid-header">
+	<!-- wp:html -->
+	<div class="rf-brand-bar"></div>
+	<!-- /wp:html -->
+
+	<!-- wp:group {"className":"rf-header-inner","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
+	<div class="wp-block-group rf-header-inner">
+		<!-- wp:group {"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+		<div class="wp-block-group">
+			<!-- wp:site-logo {"width":170,"shouldSyncIcon":true} /-->
+			<!-- wp:site-title {"level":0,"style":{"typography":{"fontFamily":"var(--wp--preset--font-family--heading)","fontWeight":"800","fontSize":"1.25rem","letterSpacing":"-0.03em"}}} /-->
+		</div>
+		<!-- /wp:group -->
+
+		<!-- wp:html -->
+		<div class="rf-header-actions">
+			<button type="button" class="rf-glass-icon-btn" data-rf-menu-toggle aria-expanded="false" aria-label="Abrir menú y buscador">
+				<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+					<line x1="3" y1="6" x2="21" y2="6"></line>
+					<line x1="3" y1="12" x2="21" y2="12"></line>
+					<line x1="3" y1="18" x2="21" y2="18"></line>
+				</svg>
+			</button>
+		</div>
+		<!-- /wp:html -->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- wp:group {"className":"rf-glass-drawer","layout":{"type":"default"}} -->
+	<div class="wp-block-group rf-glass-drawer" data-rf-drawer>
+		<!-- wp:group {"className":"rf-drawer-content","layout":{"type":"default"}} -->
+		<div class="wp-block-group rf-drawer-content">
+			<!-- wp:search {"label":"Buscar","showLabel":false,"placeholder":"Buscar noticias, artistas, ediciones...","buttonText":"Buscar","buttonPosition":"button-inside","buttonUseIcon":true,"style":{"border":{"radius":"9999px","width":"1px"},"color":{"background":"rgba(255,255,255,0.9)"}},"borderColor":"border"} /-->
+
+			<!-- wp:navigation {"className":"rf-drawer-nav","overlayMenu":"never","layout":{"type":"flex","flexWrap":"wrap"},"style":{"spacing":{"blockGap":"8px"}}} -->
+				<!-- wp:navigation-link {"label":"Inicio","url":"/","kind":"custom","isTopLevelLink":true} /-->
+				<!-- wp:navigation-link {"label":"Revistas Digitales","url":"/revistas-digitales/","kind":"custom","isTopLevelLink":true} /-->
+				<!-- wp:navigation-link {"label":"Noticias","url":"/noticias/","kind":"custom","isTopLevelLink":true} /-->
+				<!-- wp:navigation-link {"label":"Sobre Nosotros","url":"/sobre-nosotros/","kind":"custom","isTopLevelLink":true} /-->
+				<!-- wp:navigation-link {"label":"Contacto","url":"/contacto/","kind":"custom","isTopLevelLink":true} /-->
+			<!-- /wp:navigation -->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
