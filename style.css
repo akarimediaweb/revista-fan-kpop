@@ -6,7 +6,7 @@ Primary Branch:main
 Author: Revista Fan Editorial (Akari Media Group)
 Author URI: https://revistafankpop.com
 Description: Tema editorial minimalista y moderno para Revista Fan K-pop. Encabezado Liquid Glass blanco esmerilado con menu desplegable, banner carrusel compacto estilo revista, capsulas de categoria, seccion +Kultura y fichas de autor con compartir rapido.
-Version: 2.0.1
+Version: 2.0.2
 Requires at least: 6.4
 Tested up to: 6.7
 Requires PHP: 8.0
@@ -235,7 +235,7 @@ body {
   min-height: 440px !important;
   display: flex !important;
   align-items: flex-end !important;
-  padding: 32px 28px !important;
+  padding: 32px 28px 20px 28px !important;
 }
 
 .rf-hero-slide .wp-block-cover__background {
@@ -344,7 +344,7 @@ body {
   }
   .rf-hero-slide {
     min-height: 360px !important;
-    padding: 20px 18px !important;
+    padding: 20px 18px 16px 18px !important;
   }
   .rf-hero-slide .wp-block-cover__inner-container {
     padding-right: 0;
