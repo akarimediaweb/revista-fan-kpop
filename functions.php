@@ -17,6 +17,13 @@ function rf_kpop_setup() {
 }
 add_action( 'after_setup_theme', 'rf_kpop_setup' );
 
+function rf_kpop_register_nav_menus() {
+	register_nav_menus( array(
+		'primary' => __( 'Menú Principal (Cabecera)', 'revista-fan-kpop' ),
+	) );
+}
+add_action( 'init', 'rf_kpop_register_nav_menus' );
+
 function rf_kpop_enqueue_assets() {
 	wp_enqueue_style(
 		'rf-kpop-google-fonts',
