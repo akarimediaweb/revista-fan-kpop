@@ -8,14 +8,14 @@
       "defaultPalette": false,
       "defaultGradients": false,
       "palette": [
-        { "name": "Negro Editorial", "slug": "ink", "color": "#0D0D12" },
+        { "name": "Negro Editorial", "slug": "ink", "color": "#111111" },
         { "name": "Blanco Puro", "slug": "canvas", "color": "#FFFFFF" },
-        { "name": "Superficie Suave", "slug": "surface", "color": "#F7F6FA" },
+        { "name": "Superficie Suave", "slug": "surface", "color": "#F5F5F7" },
         { "name": "Morado Revista Fan", "slug": "brand-purple", "color": "#A81CFF" },
         { "name": "Rosa Neón Suave", "slug": "brand-pink", "color": "#F58BFF" },
         { "name": "Lavanda Cápsula", "slug": "brand-lavender", "color": "#F3E5FF" },
-        { "name": "Gris Editorial", "slug": "muted", "color": "#5E5E6E" },
-        { "name": "Borde Sutil", "slug": "border", "color": "#E6E4EE" }
+        { "name": "Gris Editorial", "slug": "muted", "color": "#6E6E73" },
+        { "name": "Borde Sutil", "slug": "border", "color": "#EFEFEF" }
       ],
       "gradients": [
         {
@@ -29,14 +29,14 @@
       "defaultFontSizes": false,
       "fontFamilies": [
         {
-          "name": "Plus Jakarta Sans (Editorial)",
+          "name": "Apple Editorial Display",
           "slug": "heading",
-          "fontFamily": "'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+          "fontFamily": "-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Plus Jakarta Sans', Roboto, sans-serif"
         },
         {
-          "name": "Inter (Lectura)",
+          "name": "Apple Editorial Text",
           "slug": "body",
-          "fontFamily": "'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
+          "fontFamily": "-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', Roboto, sans-serif"
         }
       ],
       "fontSizes": [
@@ -64,14 +64,14 @@
     "typography": {
       "fontFamily": "var(--wp--preset--font-family--body)",
       "fontSize": "var(--wp--preset--font-size--medium)",
-      "lineHeight": "1.65"
+      "lineHeight": "1.6"
     },
     "elements": {
       "heading": {
         "typography": {
           "fontFamily": "var(--wp--preset--font-family--heading)",
           "fontWeight": "800",
-          "letterSpacing": "-0.025em",
+          "letterSpacing": "-0.03em",
           "lineHeight": "1.15"
         },
         "color": {
@@ -105,7 +105,7 @@
     }
   },
   "templateParts": [
-    { "name": "header", "title": "Encabezado Liquid Glass", "area": "header" },
+    { "name": "header", "title": "Encabezado Minimalista Blanco", "area": "header" },
     { "name": "footer", "title": "Pie de Página Editorial", "area": "footer" }
   ]
 }

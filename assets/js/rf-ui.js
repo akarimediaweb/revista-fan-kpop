@@ -1,8 +1,8 @@
 document.addEventListener('DOMContentLoaded', () => {
-  const header = document.querySelector('.rf-liquid-header');
+  const header = document.querySelector('.rf-liquid-header, .rf-site-header');
   if (header) {
     const onScroll = () => {
-      if (window.scrollY > 14) {
+      if (window.scrollY > 12) {
         header.classList.add('is-scrolled');
       } else {
         header.classList.remove('is-scrolled');
@@ -47,50 +47,6 @@ document.addEventListener('DOMContentLoaded', () => {
           if (labelEl) labelEl.textContent = 'Compartir';
         }, 2200);
       }
-    });
-  });
-
-  document.querySelectorAll('.rf-hero-carousel').forEach((carousel) => {
-    const track = carousel.querySelector('.rf-hero-slides');
-    const prevBtn = carousel.querySelector('[data-rf-prev]');
-    const nextBtn = carousel.querySelector('[data-rf-next]');
-    if (!track) return;
-
-    const slideWidth = () => track.clientWidth;
-
-    if (prevBtn) {
-      prevBtn.addEventListener('click', () => {
-        track.scrollBy({ left: -slideWidth(), behavior: 'smooth' });
-      });
-    }
-
-    if (nextBtn) {
-      nextBtn.addEventListener('click', () => {
-        if (track.scrollLeft + slideWidth() >= track.scrollWidth - 10) {
-          track.scrollTo({ left: 0, behavior: 'smooth' });
-        } else {
-          track.scrollBy({ left: slideWidth(), behavior: 'smooth' });
-        }
-      });
-    }
-
-    let autoTimer = setInterval(() => {
-      if (track.scrollLeft + slideWidth() >= track.scrollWidth - 10) {
-        track.scrollTo({ left: 0, behavior: 'smooth' });
-      } else {
-        track.scrollBy({ left: slideWidth(), behavior: 'smooth' });
-      }
-    }, 6500);
-
-    carousel.addEventListener('mouseenter', () => clearInterval(autoTimer));
-    carousel.addEventListener('mouseleave', () => {
-      autoTimer = setInterval(() => {
-        if (track.scrollLeft + slideWidth() >= track.scrollWidth - 10) {
-          track.scrollTo({ left: 0, behavior: 'smooth' });
-        } else {
-          track.scrollBy({ left: slideWidth(), behavior: 'smooth' });
-        }
-      }, 6500);
     });
   });
 });

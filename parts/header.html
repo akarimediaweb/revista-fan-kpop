@@ -1,26 +1,22 @@
-<!-- wp:group {"className":"rf-liquid-header","layout":{"type":"default"}} -->
-<div class="wp-block-group rf-liquid-header">
-	<!-- wp:html -->
-	<div class="rf-brand-bar"></div>
-	<!-- /wp:html -->
-
+<!-- wp:group {"tagName":"header","className":"rf-liquid-header","style":{"color":{"background":"#ffffff"},"spacing":{"padding":{"top":"14px","bottom":"14px","left":"20px","right":"20px"}}},"layout":{"type":"default"}} -->
+<header class="wp-block-group rf-liquid-header has-background" style="background-color:#ffffff;padding-top:14px;padding-right:20px;padding-bottom:14px;padding-left:20px">
 	<!-- wp:group {"className":"rf-header-inner","layout":{"type":"flex","flexWrap":"nowrap","justifyContent":"space-between","verticalAlignment":"center"}} -->
 	<div class="wp-block-group rf-header-inner">
-		<!-- wp:group {"style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
-		<div class="wp-block-group">
+		<!-- wp:group {"className":"rf-header-brand","style":{"spacing":{"blockGap":"10px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+		<div class="wp-block-group rf-header-brand">
 			<!-- wp:site-logo {"width":170,"shouldSyncIcon":true} /-->
 			<!-- wp:site-title {"level":0,"style":{"typography":{"fontFamily":"var(--wp--preset--font-family--heading)","fontWeight":"800","fontSize":"1.25rem","letterSpacing":"-0.03em"}}} /-->
 		</div>
 		<!-- /wp:group -->
 
-		<!-- wp:group {"style":{"spacing":{"blockGap":"14px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
-		<div class="wp-block-group">
-			<!-- wp:search {"label":"Buscar","showLabel":false,"placeholder":"Buscar noticias, artistas...","buttonText":"Buscar","buttonPosition":"button-inside","buttonUseIcon":true,"style":{"border":{"radius":"9999px","width":"1px"},"color":{"background":"rgba(255,255,255,0.9)"}},"borderColor":"border"} /-->
+		<!-- wp:group {"className":"rf-header-actions","style":{"spacing":{"blockGap":"14px"}},"layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"}} -->
+		<div class="wp-block-group rf-header-actions">
+			<!-- wp:search {"label":"Buscar","showLabel":false,"placeholder":"Buscar noticias, artistas...","buttonText":"Buscar","buttonPosition":"button-inside","buttonUseIcon":true,"style":{"border":{"radius":"9999px","width":"1px"},"color":{"background":"#f5f5f7"}},"borderColor":"border"} /-->
 
-			<!-- wp:navigation {"className":"rf-main-nav","overlayMenu":"mobile","showSubmenuIcon":true,"layout":{"type":"flex","justifyContent":"right","orientation":"horizontal"}} /-->
+			<!-- wp:navigation {"overlayMenu":"mobile"} /-->
 		</div>
 		<!-- /wp:group -->
 	</div>
 	<!-- /wp:group -->
-</div>
+</header>
 <!-- /wp:group -->
