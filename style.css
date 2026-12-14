@@ -6,7 +6,7 @@ Primary Branch: main
 Author: Revista Fan Editorial (Akari Media Group)
 Author URI: https://revistafankpop.com
 Description: Tema editorial minimalista y moderno para Revista Fan K-pop con paleta morada oficial (#A81CFF, #7B00E0), barra superior de degradado, micro-texto para categorías/etiquetas, diseño de artículo estilo 1kpop.cl y modo claro limpio forzado.
-Version: 2.1.1
+Version: 2.1.2
 Requires at least: 6.4
 Tested up to: 6.7
 Requires PHP: 8.0
@@ -703,4 +703,45 @@ body::before {
   width: 14px !important;
   height: 14px !important;
   fill: currentColor !important;
+}
+
+/* REGLAS ADICIONALES PARA EL MENÚ DE NAVEGACIÓN (.wp-block-navigation) */
+.wp-block-navigation .wp-block-navigation__submenu-container {
+  position: static !important;
+  top: auto !important;
+  left: auto !important;
+  width: 100% !important;
+  min-width: 100% !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 4px 0 12px 16px !important;
+  margin: 6px 0 0 0 !important;
+  border-left: 2px solid #A81CFF !important;
+}
+
+.wp-block-navigation .wp-block-navigation__submenu-container .wp-block-navigation-item__content {
+  display: block !important;
+  width: 100% !important;
+  padding: 10px 12px !important;
+  font-size: 15px !important;
+  font-weight: 500 !important;
+  color: #444444 !important;
+  border: none !important;
+  border-radius: 0 !important;
+}
+
+.wp-block-navigation .wp-block-navigation__submenu-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  opacity: 1 !important;
+  visibility: visible !important;
+  color: #A81CFF !important;
+}
+
+.wp-block-navigation .wp-block-navigation__responsive-container-close {
+  border: 1px solid #e5e5ea !important;
+  border-radius: 10px !important;
 }
