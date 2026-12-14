@@ -12,8 +12,12 @@ document.addEventListener('DOMContentLoaded', () => {
     onScroll();
   }
 
-  // Interruptor de Modo Oscuro (Compacto en cabecera)
-  const toggleBtns = document.querySelectorAll('.rf-dark-mode-toggle');
+  // Eliminar cualquier botón flotante de modo oscuro del DOM
+  const floatingToggles = document.querySelectorAll('.rf-floating-dark-toggle, .floating-dark-mode, [data-rf-floating-dark-mode], .rf-dark-mode-floating, #rf-floating-dark-toggle');
+  floatingToggles.forEach(el => el.remove());
+
+  // Conectar botones de cambio de tema ([data-rf-theme-toggle] y .rf-dark-mode-toggle por retrocompatibilidad)
+  const toggleBtns = document.querySelectorAll('[data-rf-theme-toggle], .rf-dark-mode-toggle');
   if (toggleBtns.length > 0) {
     toggleBtns.forEach((toggleBtn) => {
       toggleBtn.addEventListener('click', () => {
