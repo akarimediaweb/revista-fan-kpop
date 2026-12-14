@@ -5,8 +5,8 @@ GitHub Theme URI: https://github.com/akarimediaweb/revista-fan-kpop
 Primary Branch: main
 Author: Revista Fan Editorial (Akari Media Group)
 Author URI: https://revistafankpop.com
-Description: Tema editorial minimalista y moderno para Revista Fan K-pop con paleta morada oficial (#A81CFF, #7B00E0), barra superior de degradado, micro-texto para categorías/etiquetas, diseño de artículo estilo 1kpop.cl y modo oscuro completo con interruptor flotante.
-Version: 2.0.9
+Description: Tema editorial minimalista y moderno para Revista Fan K-pop con paleta morada oficial (#A81CFF, #7B00E0), barra superior de degradado, micro-texto para categorías/etiquetas, diseño de artículo estilo 1kpop.cl y modo oscuro completo con interruptor en cabecera.
+Version: 2.1.0
 Requires at least: 6.4
 Tested up to: 6.7
 Requires PHP: 8.0
@@ -25,7 +25,7 @@ Tags: full-site-editing, block-patterns, blog, news, entertainment, editorial
   --rf-subtle: #86868b;
   --rf-border: #efefef;
   --rf-border-subtle: #e5e5ea;
-  --rf-surface: #f5f5f7;
+  --rf-surface: #F8F8FA;
   --rf-purple: #A81CFF;
   --rf-purple-dark: #7B00E0;
   --rf-radius-card: 18px;
@@ -138,7 +138,7 @@ body.dark-mode .rf-liquid-header.is-scrolled {
 .rf-header-actions {
   display: flex !important;
   align-items: center !important;
-  gap: 14px !important;
+  gap: 12px !important;
 }
 
 /* Buscador Redondeado Estilo Apple */
@@ -463,19 +463,20 @@ body.dark-mode body.has-modal-open .wp-block-navigation__responsive-container {
   }
 }
 
-/* 2. MICRO-TEXTO EDITORIAL PARA CATEGORÍAS Y ETIQUETAS */
+/* 2. MICRO-TEXTO EDITORIAL PARA CATEGORÍAS Y ETIQUETAS (SIN BURBUJAS) */
 .wp-block-post-terms,
 .taxonomy-category,
 .rf-meta-category,
 .rf-meta-tags {
-  font-size: 0 !important; /* Oculta comas y texto plano separador */
+  font-size: 0 !important;
   letter-spacing: normal !important;
 }
 
 .wp-block-post-terms a,
 .taxonomy-category a,
 .rf-meta-category a,
-.rf-meta-tags a {
+.rf-meta-tags a,
+.rf-article-card .wp-block-post-terms a {
   display: inline-block !important;
   font-size: 11px !important;
   font-weight: 700 !important;
@@ -486,7 +487,7 @@ body.dark-mode body.has-modal-open .wp-block-navigation__responsive-container {
   background: transparent !important;
   border: none !important;
   padding: 0 !important;
-  margin-right: 10px !important;
+  margin-right: 12px !important;
   margin-bottom: 4px !important;
   transition: color 0.2s ease, opacity 0.2s ease !important;
 }
@@ -494,33 +495,15 @@ body.dark-mode body.has-modal-open .wp-block-navigation__responsive-container {
 .wp-block-post-terms a:hover,
 .taxonomy-category a:hover,
 .rf-meta-category a:hover,
-.rf-meta-tags a:hover {
+.rf-meta-tags a:hover,
+.rf-article-card .wp-block-post-terms a:hover {
   color: var(--rf-purple-dark) !important;
   opacity: 0.85 !important;
+  background: transparent !important;
+  border-color: transparent !important;
 }
 
-/* Excepción para cápsulas si se requieren en tarjetas */
-.rf-article-card .wp-block-post-terms {
-  font-size: 0 !important;
-}
-
-.rf-article-card .wp-block-post-terms a {
-  background: var(--rf-surface) !important;
-  border: 1px solid var(--rf-border-subtle) !important;
-  border-radius: 9999px !important;
-  padding: 3px 10px !important;
-  font-size: 11px !important;
-  color: var(--rf-purple) !important;
-  margin-right: 6px !important;
-}
-
-.rf-article-card .wp-block-post-terms a:hover {
-  background: var(--rf-purple) !important;
-  color: #ffffff !important;
-  border-color: var(--rf-purple) !important;
-}
-
-/* TARJETAS DE NOTICIAS EDITORIALES */
+/* TARJETAS DE NOTICIAS EDITORIALES CON CONTORNOS Y ACENTOS MORADOS */
 .rf-article-card {
   background: var(--rf-surface) !important;
   border-radius: 18px !important;
@@ -540,8 +523,8 @@ body.dark-mode .rf-article-card {
 
 .rf-article-card:hover {
   transform: translateY(-5px) !important;
-  border-color: var(--rf-purple) !important;
-  box-shadow: 0 16px 36px rgba(168, 28, 255, 0.08) !important;
+  border-color: #A81CFF !important;
+  box-shadow: 0 16px 36px rgba(168, 28, 255, 0.12) !important;
 }
 
 .rf-article-card .wp-block-post-featured-image {
@@ -631,7 +614,7 @@ body.dark-mode .rf-article-card {
   transform: translateX(3px) !important;
 }
 
-/* 3. ARTÍCULO INDIVIDUAL ESTILO 1KPOP.CL */
+/* 3. ARTÍCULO INDIVIDUAL & BOTÓN COMPARTIR */
 .rf-author-share-bar {
   display: flex !important;
   align-items: center !important;
@@ -668,19 +651,27 @@ body.dark-mode .rf-author-share-bar {
   align-items: center !important;
   gap: 7px !important;
   padding: 8px 16px !important;
+  font-size: 13px !important;
   border-radius: 9999px !important;
-  border: 1px solid var(--rf-border-subtle) !important;
+  border: 1px solid #A81CFF !important;
   background: #ffffff !important;
   color: var(--rf-ink) !important;
-  font-size: 0.82rem !important;
   font-weight: 600 !important;
   cursor: pointer !important;
   transition: all 0.2s ease !important;
 }
 
+.rf-share-btn svg {
+  width: 16px !important;
+  height: 16px !important;
+  flex-shrink: 0 !important;
+  fill: none !important;
+  stroke: currentColor !important;
+}
+
 body.dark-mode .rf-share-btn {
-  background: #1C1C24 !important;
-  border-color: #2C2C35 !important;
+  background: #141418 !important;
+  border-color: #A81CFF !important;
   color: #F5F5F7 !important;
 }
 
@@ -691,43 +682,39 @@ body.dark-mode .rf-share-btn {
   border-color: var(--rf-purple) !important;
 }
 
-/* 5. INTERRUPTOR FLOTANTE DE MODO OSCURO */
+/* 5. INTERRUPTOR DE MODO OSCURO EN CABECERA */
 .rf-dark-mode-toggle {
-  position: fixed !important;
-  bottom: 24px !important;
-  right: 24px !important;
-  z-index: 999998 !important;
-  display: flex !important;
+  display: inline-flex !important;
   align-items: center !important;
   justify-content: center !important;
-  width: 48px !important;
-  height: 48px !important;
-  background: #ffffff !important;
-  color: #111111 !important;
-  border: 1px solid #e5e5ea !important;
-  border-radius: 9999px !important;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12) !important;
+  width: 40px !important;
+  height: 40px !important;
+  background: var(--rf-surface) !important;
+  color: var(--rf-ink) !important;
+  border: 1px solid var(--rf-border-subtle) !important;
+  border-radius: 10px !important;
   cursor: pointer !important;
-  transition: all 0.25s cubic-bezier(0.16, 1, 0.3, 1) !important;
+  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
   padding: 0 !important;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04) !important;
 }
 
 body.dark-mode .rf-dark-mode-toggle {
-  background: #1C1C24 !important;
+  background: #1c1c24 !important;
   color: #F5F5F7 !important;
-  border-color: #2C2C35 !important;
-  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4) !important;
+  border-color: #2c2c35 !important;
 }
 
 .rf-dark-mode-toggle:hover {
-  transform: scale(1.08) translateY(-2px) !important;
+  background: var(--rf-border-subtle) !important;
   border-color: var(--rf-purple) !important;
   color: var(--rf-purple) !important;
+  transform: scale(1.03) !important;
 }
 
 .rf-dark-mode-toggle svg {
-  width: 20px !important;
-  height: 20px !important;
+  width: 18px !important;
+  height: 18px !important;
   fill: currentColor !important;
 }
 
