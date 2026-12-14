@@ -49,6 +49,24 @@ function rf_kpop_enqueue_assets() {
 }
 add_action( 'wp_enqueue_scripts', 'rf_kpop_enqueue_assets' );
 
+// Inyectar script inline o asegurar que el modo oscuro se aplique sin parpadeo (FOUC prevention)
+function rf_kpop_dark_mode_script() {
+	?>
+	<script>
+		(function() {
+			try {
+				var savedMode = localStorage.getItem('rf_dark_mode');
+				if (savedMode === 'true' || (savedMode === null && window.matchMedia('(prefers-color-scheme: dark)').matches)) {
+					document.documentElement.classList.add('dark-mode');
+					document.body.classList.add('dark-mode');
+				}
+			} catch (e) {}
+		})();
+	</script>
+	<?php
+}
+add_action( 'wp_head', 'rf_kpop_dark_mode_script', 0 );
+
 function rf_kpop_register_pattern_categories() {
 	register_block_pattern_category(
 		'revista-fan',
