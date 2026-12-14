@@ -5,7 +5,7 @@ GitHub Theme URI: https://github.com/akarimediaweb/revista-fan-kpop
 Primary Branch: main
 Author: Revista Fan Editorial (Akari Media Group)
 Author URI: https://revistafankpop.com
-Description: Tema editorial minimalista y moderno para Revista Fan K-pop con paleta morada oficial (#A81CFF, #7B00E0), barra superior de degradado, micro-texto para categorías/etiquetas, diseño de artículo estilo 1kpop.cl y modo oscuro completo con interruptor en cabecera.
+Description: Tema editorial minimalista y moderno para Revista Fan K-pop con paleta morada oficial (#A81CFF, #7B00E0), barra superior de degradado, micro-texto para categorías/etiquetas, diseño de artículo estilo 1kpop.cl y modo claro limpio forzado.
 Version: 2.1.0
 Requires at least: 6.4
 Tested up to: 6.7
@@ -31,21 +31,6 @@ Tags: full-site-editing, block-patterns, blog, news, entertainment, editorial
   --rf-radius-card: 18px;
 }
 
-html.dark-mode,
-body.dark-mode {
-  --rf-ink: #F5F5F7;
-  --rf-ink-soft: #E0E0E6;
-  --rf-muted: #A1A1A6;
-  --rf-subtle: #86868B;
-  --rf-border: #26262E;
-  --rf-border-subtle: #2C2C35;
-  --rf-surface: #141418;
-  --rf-purple: #C056FF;
-  --rf-purple-dark: #A81CFF;
-  background-color: #0A0A0C !important;
-  color: #E0E0E6 !important;
-}
-
 html, body {
   scroll-behavior: smooth;
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
@@ -60,11 +45,6 @@ body {
   position: relative;
 }
 
-body.dark-mode {
-  background-color: #0A0A0C !important;
-  color: #E0E0E6 !important;
-}
-
 /* Barra superior fija de 3px con degradado morado oficial */
 body::before {
   content: "";
@@ -77,7 +57,7 @@ body::before {
   z-index: 1000000;
 }
 
-/* Cabecera Minimalista Blanca / Oscura */
+/* Cabecera Minimalista Blanca */
 .rf-liquid-header,
 .rf-site-header,
 header.wp-block-group,
@@ -93,24 +73,12 @@ header.wp-block-group,
   transition: background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease !important;
 }
 
-body.dark-mode .rf-liquid-header,
-body.dark-mode .rf-site-header,
-body.dark-mode header.wp-block-group {
-  background: rgba(20, 20, 24, 0.92) !important;
-  backdrop-filter: blur(20px) saturate(180%) !important;
-  border-bottom-color: #26262E !important;
-}
-
 .rf-liquid-header.is-scrolled {
   background: rgba(255, 255, 255, 0.94) !important;
   backdrop-filter: blur(20px) saturate(180%) !important;
   -webkit-backdrop-filter: blur(20px) saturate(180%) !important;
   border-bottom-color: var(--rf-border-subtle) !important;
   box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05) !important;
-}
-
-body.dark-mode .rf-liquid-header.is-scrolled {
-  background: rgba(10, 10, 12, 0.94) !important;
 }
 
 .rf-header-inner {
@@ -161,10 +129,6 @@ body.dark-mode .rf-liquid-header.is-scrolled {
   background: #ffffff !important;
   border-color: var(--rf-purple) !important;
   box-shadow: 0 0 0 3px rgba(168, 28, 255, 0.1) !important;
-}
-
-body.dark-mode .wp-block-search__inside-wrapper:focus-within {
-  background: #141418 !important;
 }
 
 .wp-block-search__input {
@@ -262,11 +226,6 @@ body.has-modal-open .wp-block-navigation__responsive-container {
   align-items: stretch !important;
 }
 
-body.dark-mode .wp-block-navigation__responsive-container.is-menu-open,
-body.dark-mode body.has-modal-open .wp-block-navigation__responsive-container {
-  background: #0A0A0C !important;
-}
-
 .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-close,
 .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__responsive-dialog {
   position: static !important;
@@ -325,7 +284,7 @@ body.dark-mode body.has-modal-open .wp-block-navigation__responsive-container {
   fill: currentColor !important;
 }
 
-/* Enlaces principales del menú móvil (20px, borde inferior sutil) */
+/* Enlaces principales del menú móvil */
 .wp-block-navigation__responsive-container.is-menu-open ul.wp-block-navigation__container,
 .wp-block-navigation__responsive-container.is-menu-open .wp-block-navigation__container {
   display: flex !important;
@@ -463,7 +422,7 @@ body.dark-mode body.has-modal-open .wp-block-navigation__responsive-container {
   }
 }
 
-/* 2. MICRO-TEXTO EDITORIAL PARA CATEGORÍAS Y ETIQUETAS (SIN BURBUJAS) */
+/* 2. MICRO-TEXTO EDITORIAL PARA CATEGORÍAS Y ETIQUETAS */
 .wp-block-post-terms,
 .taxonomy-category,
 .rf-meta-category,
@@ -514,11 +473,6 @@ body.dark-mode body.has-modal-open .wp-block-navigation__responsive-container {
   height: 100% !important;
   display: flex !important;
   flex-direction: column !important;
-}
-
-body.dark-mode .rf-article-card {
-  background: #141418 !important;
-  border-color: #26262E !important;
 }
 
 .rf-article-card:hover {
@@ -628,11 +582,6 @@ body.dark-mode .rf-article-card {
   margin-bottom: 24px !important;
 }
 
-body.dark-mode .rf-author-share-bar {
-  background: #141418 !important;
-  border-color: #26262E !important;
-}
-
 .rf-author-meta {
   display: flex !important;
   align-items: center !important;
@@ -669,12 +618,6 @@ body.dark-mode .rf-author-share-bar {
   stroke: currentColor !important;
 }
 
-body.dark-mode .rf-share-btn {
-  background: #141418 !important;
-  border-color: #A81CFF !important;
-  color: #F5F5F7 !important;
-}
-
 .rf-share-btn:hover,
 .rf-share-btn.is-copied {
   background: var(--rf-purple) !important;
@@ -682,117 +625,73 @@ body.dark-mode .rf-share-btn {
   border-color: var(--rf-purple) !important;
 }
 
-/* 5. INTERRUPTOR DE MODO OSCURO EN CABECERA */
-.rf-dark-mode-toggle {
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  width: 40px !important;
-  height: 40px !important;
-  background: var(--rf-surface) !important;
-  color: var(--rf-ink) !important;
-  border: 1px solid var(--rf-border-subtle) !important;
-  border-radius: 10px !important;
-  cursor: pointer !important;
-  transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1) !important;
-  padding: 0 !important;
-  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.04) !important;
-}
+/* --- ACTUALIZACIONES REQUERIDAS (FORZAR MODO CLARO Y ESTILOS) --- */
 
-body.dark-mode .rf-dark-mode-toggle {
-  background: #1c1c24 !important;
-  color: #F5F5F7 !important;
-  border-color: #2c2c35 !important;
-}
-
-.rf-dark-mode-toggle:hover {
-  background: var(--rf-border-subtle) !important;
-  border-color: var(--rf-purple) !important;
-  color: var(--rf-purple) !important;
-  transform: scale(1.03) !important;
-}
-
-.rf-dark-mode-toggle svg {
-  width: 18px !important;
-  height: 18px !important;
-  fill: currentColor !important;
-}
-
-.rf-dark-mode-toggle .rf-sun-icon {
-  display: block;
-}
-
-.rf-dark-mode-toggle .rf-moon-icon {
-  display: none;
-}
-
-body.dark-mode .rf-dark-mode-toggle .rf-sun-icon {
-  display: none;
-}
-
-body.dark-mode .rf-dark-mode-toggle .rf-moon-icon {
-  display: block;
-}
-
-/* --- ACTUALIZACIONES FINALES REQUERIDAS --- */
-
-/* 1) Modo claro estricto en html:not(.dark-mode) body con fondo #FFFFFF, tarjetas #F8F8FA y texto #111111 */
-html:not(.dark-mode) body {
+/* 1) Forzar modo claro limpio en todo el sitio y ocultar botones/toggles de modo oscuro */
+html, body {
   background-color: #FFFFFF !important;
   color: #111111 !important;
 }
-html:not(.dark-mode) .rf-article-card,
-html:not(.dark-mode) .wp-block-post,
-html:not(.dark-mode) .rf-author-share-bar,
-html:not(.dark-mode) .rf-surface {
+.rf-article-card,
+.wp-block-post,
+.rf-author-share-bar,
+.rf-surface {
   background-color: #F8F8FA !important;
 }
-
-/* 2) Modo oscuro en html.dark-mode body con fondo #0A0A0C, tarjetas #141418, bordes #26262E, texto #F5F5F7 y acentos #C056FF */
-html.dark-mode body {
-  background-color: #0A0A0C !important;
-  color: #F5F5F7 !important;
-}
-html.dark-mode .rf-article-card,
-html.dark-mode .wp-block-post,
-html.dark-mode .rf-author-share-bar,
-html.dark-mode .rf-surface {
-  background-color: #141418 !important;
-  border-color: #26262E !important;
-}
-html.dark-mode {
-  --rf-border: #26262E !important;
-  --rf-border-subtle: #26262E !important;
-  --rf-purple: #C056FF !important;
-  --rf-purple-dark: #A81CFF !important;
+.rf-theme-toggle,
+.rf-dark-mode-toggle,
+[data-rf-theme-toggle] {
+  display: none !important;
 }
 
-/* 3) Fijar width: 16px y height: 16px en los SVG dentro de botones de compartir y estilizar .rf-theme-toggle y botones compartir como pildoras compactas con borde morado #A81CFF */
+/* 2) Botón compartir como píldora compacta con borde morado #A81CFF y SVG de 16x16px */
+.rf-share-btn,
+[data-rf-share],
+.wp-block-buttons .wp-block-button__link {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+  padding: 6px 14px !important;
+  border-radius: 9999px !important;
+  border: 1px solid #A81CFF !important;
+  background: #FFFFFF !important;
+  color: #111111 !important;
+  font-size: 13px !important;
+  font-weight: 600 !important;
+}
 .rf-share-btn svg,
 [data-rf-share] svg,
 .wp-block-buttons .wp-block-button__link svg {
   width: 16px !important;
   height: 16px !important;
+  flex-shrink: 0 !important;
+  fill: none !important;
+  stroke: currentColor !important;
 }
-.rf-theme-toggle,
-[data-rf-theme-toggle],
-.rf-dark-mode-toggle,
-.rf-share-btn,
-[data-rf-share] {
-  border-radius: 9999px !important;
-  border: 1px solid #A81CFF !important;
-  padding: 6px 14px !important;
-  display: inline-flex !important;
-  align-items: center !important;
-  justify-content: center !important;
-  gap: 6px !important;
+.rf-share-btn:hover,
+[data-rf-share]:hover {
+  background: #A81CFF !important;
+  color: #FFFFFF !important;
+  border-color: #A81CFF !important;
 }
 
-/* 4) Contornos morados sutiles #A81CFF y flechitas limpias en .wp-block-navigation__submenu-icon */
+/* 3) Contornos morados sutiles #A81CFF, barra superior de 3px y flechitas limpias en submenús */
+body::before {
+  content: "" !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 3px !important;
+  background: linear-gradient(90deg, #A81CFF 0%, #7B00E0 50%, #F58BFF 100%) !important;
+  z-index: 1000000 !important;
+}
 .rf-article-card:hover,
 .wp-block-search__inside-wrapper:focus-within,
 .wp-block-navigation__responsive-container-open:hover {
   border-color: #A81CFF !important;
+  box-shadow: 0 0 0 3px rgba(168, 28, 255, 0.1) !important;
 }
 .wp-block-navigation__submenu-icon {
   display: inline-flex !important;
