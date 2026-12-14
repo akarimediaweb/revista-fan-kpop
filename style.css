@@ -733,3 +733,75 @@ body.dark-mode .rf-dark-mode-toggle .rf-sun-icon {
 body.dark-mode .rf-dark-mode-toggle .rf-moon-icon {
   display: block;
 }
+
+/* --- ACTUALIZACIONES FINALES REQUERIDAS --- */
+
+/* 1) Modo claro estricto en html:not(.dark-mode) body con fondo #FFFFFF, tarjetas #F8F8FA y texto #111111 */
+html:not(.dark-mode) body {
+  background-color: #FFFFFF !important;
+  color: #111111 !important;
+}
+html:not(.dark-mode) .rf-article-card,
+html:not(.dark-mode) .wp-block-post,
+html:not(.dark-mode) .rf-author-share-bar,
+html:not(.dark-mode) .rf-surface {
+  background-color: #F8F8FA !important;
+}
+
+/* 2) Modo oscuro en html.dark-mode body con fondo #0A0A0C, tarjetas #141418, bordes #26262E, texto #F5F5F7 y acentos #C056FF */
+html.dark-mode body {
+  background-color: #0A0A0C !important;
+  color: #F5F5F7 !important;
+}
+html.dark-mode .rf-article-card,
+html.dark-mode .wp-block-post,
+html.dark-mode .rf-author-share-bar,
+html.dark-mode .rf-surface {
+  background-color: #141418 !important;
+  border-color: #26262E !important;
+}
+html.dark-mode {
+  --rf-border: #26262E !important;
+  --rf-border-subtle: #26262E !important;
+  --rf-purple: #C056FF !important;
+  --rf-purple-dark: #A81CFF !important;
+}
+
+/* 3) Fijar width: 16px y height: 16px en los SVG dentro de botones de compartir y estilizar .rf-theme-toggle y botones compartir como pildoras compactas con borde morado #A81CFF */
+.rf-share-btn svg,
+[data-rf-share] svg,
+.wp-block-buttons .wp-block-button__link svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+.rf-theme-toggle,
+[data-rf-theme-toggle],
+.rf-dark-mode-toggle,
+.rf-share-btn,
+[data-rf-share] {
+  border-radius: 9999px !important;
+  border: 1px solid #A81CFF !important;
+  padding: 6px 14px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 6px !important;
+}
+
+/* 4) Contornos morados sutiles #A81CFF y flechitas limpias en .wp-block-navigation__submenu-icon */
+.rf-article-card:hover,
+.wp-block-search__inside-wrapper:focus-within,
+.wp-block-navigation__responsive-container-open:hover {
+  border-color: #A81CFF !important;
+}
+.wp-block-navigation__submenu-icon {
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  color: #A81CFF !important;
+}
+.wp-block-navigation__submenu-icon svg {
+  width: 14px !important;
+  height: 14px !important;
+  fill: currentColor !important;
+}
