@@ -2,217 +2,216 @@
 
 <!-- wp:group {"tagName":"main","style":{"spacing":{"padding":{"top":"36px","bottom":"64px","left":"20px","right":"20px"}}},"layout":{"type":"constrained","contentSize":"1240px"}} -->
 <main class="wp-block-group" style="padding-top:36px;padding-right:20px;padding-bottom:64px;padding-left:20px">
-	<!-- wp:group {"style":{"spacing":{"margin":{"bottom":"44px"}}},"layout":{"type":"default"}} -->
-	<div class="wp-block-group" style="margin-bottom:44px">
-		<!-- wp:group {"className":"rf-section-header","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
-		<div class="wp-block-group rf-section-header">
-			<!-- wp:group {"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
-			<div class="wp-block-group">
-				<!-- wp:paragraph {"style":{"color":{"text":"#A81CFF"},"typography":{"fontSize":"0.72rem","fontWeight":"800","letterSpacing":"0.1em","textTransform":"uppercase"}}} -->
-				<p class="has-text-color" style="color:#A81CFF;font-size:0.72rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase">✦ Recién publicado</p>
-				<!-- /wp:paragraph -->
-				<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"1.9rem","fontWeight":"800"}}} -->
-				<h2 class="wp-block-heading" style="font-size:1.9rem;font-weight:800">Lo Último</h2>
-				<!-- /wp:heading -->
-			</div>
-			<!-- /wp:group -->
-			<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.86rem","fontWeight":"700"}}} -->
-			<p style="font-size:0.86rem;font-weight:700"><a href="/noticias/" style="color:#A81CFF;text-decoration:none">Ver todas las noticias →</a></p>
-			<!-- /wp:paragraph -->
-		</div>
-		<!-- /wp:group -->
-
-		<!-- wp:query {"queryId":1,"query":{"perPage":6,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
-		<div class="wp-block-query">
-			<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
-				<!-- wp:group {"className":"rf-article-card","layout":{"type":"default"}} -->
-				<div class="wp-block-group rf-article-card">
-					<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10"} /-->
-					<!-- wp:group {"style":{"spacing":{"padding":{"top":"18px","right":"20px","bottom":"20px","left":"20px"},"blockGap":"8px"}},"layout":{"type":"default"}} -->
-					<div class="wp-block-group" style="padding-top:18px;padding-right:20px;padding-bottom:20px;padding-left:20px">
-						<!-- wp:post-terms {"term":"category","className":"rf-category-pills"} /-->
-						<!-- wp:post-title {"level":3,"isLink":true,"style":{"typography":{"fontSize":"1.12rem","fontWeight":"800","lineHeight":"1.3"}}} /-->
-						<!-- wp:post-excerpt {"moreText":"","excerptLength":16,"style":{"color":{"text":"#5E5E6E"},"typography":{"fontSize":"0.88rem"}}} /-->
-						<!-- wp:post-date {"style":{"color":{"text":"#8A8899"},"typography":{"fontSize":"0.78rem","fontWeight":"500"}}} /-->
+	<!-- Seccion superior editorial -->
+	<!-- wp:columns {"style":{"spacing":{"margin":{"bottom":"52px"}}}} -->
+	<div class="wp-block-columns" style="margin-bottom:52px">
+		<!-- wp:column {"width":"66%"} -->
+		<div class="wp-block-column" style="flex-basis:66%">
+			<!-- wp:query {"queryId":1,"query":{"perPage":1,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
+			<div class="wp-block-query">
+				<!-- wp:post-template -->
+					<!-- wp:group {"className":"rf-article-card rf-featured-large","layout":{"type":"default"}} -->
+					<div class="wp-block-group rf-article-card rf-featured-large">
+						<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/9"} /-->
+						<!-- wp:group {"style":{"spacing":{"padding":{"top":"20px","right":"24px","bottom":"24px","left":"24px"},"blockGap":"10px"}},"layout":{"type":"default"}} -->
+						<div class="wp-block-group" style="padding-top:20px;padding-right:24px;padding-bottom:24px;padding-left:24px">
+							<!-- wp:post-terms {"term":"category","className":"rf-category-pills"} /-->
+							<!-- wp:post-title {"level":2,"isLink":true,"style":{"typography":{"fontSize":"1.6rem","fontWeight":"800","lineHeight":"1.25"}}} /-->
+							<!-- wp:post-excerpt {"moreText":"","excerptLength":24,"style":{"color":{"text":"#5E5E6E"},"typography":{"fontSize":"0.92rem"}}} /-->
+							<!-- wp:post-date {"style":{"color":{"text":"#8A8899"},"typography":{"fontSize":"0.78rem","fontWeight":"500"}}} /-->
+						</div>
+						<!-- /wp:group -->
 					</div>
 					<!-- /wp:group -->
-				</div>
-				<!-- /wp:group -->
-			<!-- /wp:post-template -->
-		</div>
-		<!-- /wp:query -->
-	</div>
-	<!-- /wp:group -->
-
-	<!-- wp:group {"style":{"spacing":{"margin":{"top":"52px","bottom":"20px"}}},"layout":{"type":"constrained","contentSize":"1240px"}} -->
-	<div class="wp-block-group" style="margin-top:52px;margin-bottom:20px">
-		<!-- wp:group {"className":"rf-section-header","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
-		<div class="wp-block-group rf-section-header">
-			<!-- wp:group {"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
-			<div class="wp-block-group">
-				<!-- wp:paragraph {"style":{"color":{"text":"#A81CFF"},"typography":{"fontSize":"0.72rem","fontWeight":"800","letterSpacing":"0.1em","textTransform":"uppercase"}}} -->
-				<p class="has-text-color" style="color:#A81CFF;font-size:0.72rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase">✦ Música & Comebacks</p>
-				<!-- /wp:paragraph -->
-				<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"1.75rem","fontWeight":"800"}}} -->
-				<h2 class="wp-block-heading" style="font-size:1.75rem;font-weight:800">Lo último en K-pop</h2>
-				<!-- /wp:heading -->
+				<!-- /wp:post-template -->
 			</div>
-			<!-- /wp:group -->
+			<!-- /wp:query -->
+		</div>
+		<!-- /wp:column -->
 
+		<!-- wp:column {"width":"34%"} -->
+		<div class="wp-block-column" style="flex-basis:34%">
+			<!-- wp:heading {"level":3,"style":{"typography":{"fontSize":"1.1rem","fontWeight":"800"},"spacing":{"margin":{"bottom":"16px"}}}} -->
+			<h3 class="wp-block-heading" style="font-size:1.1rem;font-weight:800;margin-bottom:16px">Más Recientes</h3>
+			<!-- /wp:heading -->
+
+			<!-- wp:query {"queryId":2,"query":{"perPage":3,"pages":0,"offset":1,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
+			<div class="wp-block-query">
+				<!-- wp:post-template -->
+					<!-- wp:group {"className":"rf-article-card rf-sidebar-item","style":{"spacing":{"margin":{"bottom":"16px"}}},"layout":{"type":"flex","flexWrap":"nowrap","blockGap":"16px"}} -->
+					<div class="wp-block-group rf-article-card rf-sidebar-item" style="margin-bottom:16px">
+						<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"4/3","width":"120px"} /-->
+						<!-- wp:group {"style":{"spacing":{"blockGap":"6px"}},"layout":{"type":"default"}} -->
+						<div class="wp-block-group">
+							<!-- wp:post-terms {"term":"category","className":"rf-category-pills"} /-->
+							<!-- wp:post-title {"level":4,"isLink":true,"style":{"typography":{"fontSize":"0.95rem","fontWeight":"800","lineHeight":"1.3"}}} /-->
+							<!-- wp:post-date {"style":{"color":{"text":"#8A8899"},"typography":{"fontSize":"0.72rem","fontWeight":"500"}}} /-->
+						</div>
+						<!-- /wp:group -->
+					</div>
+					<!-- /wp:group -->
+				<!-- /wp:post-template -->
+			</div>
+			<!-- /wp:query -->
+		</div>
+		<!-- /wp:column -->
+	</div>
+	<!-- /wp:columns -->
+
+	<!-- Seccion K-POP -->
+	<!-- wp:group {"style":{"spacing":{"margin":{"top":"48px","bottom":"48px"}}}} -->
+	<div class="wp-block-group" style="margin-top:48px;margin-bottom:48px">
+		<!-- wp:group {"className":"rf-section-header","style":{"spacing":{"margin":{"bottom":"24px"}}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
+		<div class="wp-block-group rf-section-header" style="margin-bottom:24px">
+			<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"1.5rem","fontWeight":"800"}}} -->
+			<h2 class="wp-block-heading" style="font-size:1.5rem;font-weight:800">K-POP</h2>
+			<!-- /wp:heading -->
 			<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.86rem","fontWeight":"700"}}} -->
 			<p style="font-size:0.86rem;font-weight:700"><a href="/category/k-pop/" style="color:#A81CFF;text-decoration:none">Ver todo →</a></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
 
-		<!-- wp:query {"queryId":2,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"exclude","inherit":false}} -->
-		<div class="wp-block-query">
-			<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
-				<!-- wp:group {"className":"rf-article-card","layout":{"type":"default"}} -->
-				<div class="wp-block-group rf-article-card">
-					<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10"} /-->
-					<!-- wp:group {"style":{"spacing":{"padding":{"top":"18px","right":"20px","bottom":"20px","left":"20px"},"blockGap":"8px"}},"layout":{"type":"default"}} -->
-					<div class="wp-block-group" style="padding-top:18px;padding-right:20px;padding-bottom:20px;padding-left:20px">
-						<!-- wp:post-terms {"term":"category","className":"rf-category-pills"} /-->
-						<!-- wp:post-title {"level":3,"isLink":true,"style":{"typography":{"fontSize":"1.12rem","fontWeight":"800","lineHeight":"1.3"}}} /-->
-						<!-- wp:post-excerpt {"moreText":"","excerptLength":16,"style":{"color":{"text":"#5E5E6E"},"typography":{"fontSize":"0.88rem"}}} /-->
-						<!-- wp:post-date {"style":{"color":{"text":"#8A8899"},"typography":{"fontSize":"0.78rem","fontWeight":"500"}}} /-->
+		<!-- wp:group {"className":"rf-carousel-track","style":{"border":{"color":"rgba(168,28,255,0.3)","width":"1px"},"spacing":{"padding":{"top":"24px","bottom":"24px","left":"24px","right":"24px"}}},"layout":{"type":"default"}} -->
+		<div class="wp-block-group rf-carousel-track" style="border-color:rgba(168,28,255,0.3);border-width:1px;border-style:solid;padding-top:24px;padding-right:24px;padding-bottom:24px;padding-left:24px">
+			<!-- wp:query {"queryId":3,"query":{"perPage":6,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
+			<div class="wp-block-query">
+				<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+					<!-- wp:group {"className":"rf-article-card","layout":{"type":"default"}} -->
+					<div class="wp-block-group rf-article-card">
+						<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10"} /-->
+						<!-- wp:group {"style":{"spacing":{"padding":{"top":"18px","right":"20px","bottom":"20px","left":"20px"},"blockGap":"8px"}},"layout":{"type":"default"}} -->
+						<div class="wp-block-group" style="padding-top:18px;padding-right:20px;padding-bottom:20px;padding-left:20px">
+							<!-- wp:post-terms {"term":"category","className":"rf-category-pills"} /-->
+							<!-- wp:post-title {"level":3,"isLink":true,"style":{"typography":{"fontSize":"1.12rem","fontWeight":"800","lineHeight":"1.3"}}} /-->
+							<!-- wp:post-excerpt {"moreText":"","excerptLength":16,"style":{"color":{"text":"#5E5E6E"},"typography":{"fontSize":"0.88rem"}}} /-->
+							<!-- wp:post-date {"style":{"color":{"text":"#8A8899"},"typography":{"fontSize":"0.78rem","fontWeight":"500"}}} /-->
+						</div>
+						<!-- /wp:group -->
 					</div>
 					<!-- /wp:group -->
-				</div>
-				<!-- /wp:group -->
-			<!-- /wp:post-template -->
+				<!-- /wp:post-template -->
+			</div>
+			<!-- /wp:query -->
 		</div>
-		<!-- /wp:query -->
+		<!-- /wp:group -->
 	</div>
 	<!-- /wp:group -->
 
-	<!-- wp:group {"style":{"spacing":{"margin":{"top":"52px","bottom":"20px"}}},"layout":{"type":"constrained","contentSize":"1240px"}} -->
-	<div class="wp-block-group" style="margin-top:52px;margin-bottom:20px">
-		<!-- wp:group {"className":"rf-section-header","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
-		<div class="wp-block-group rf-section-header">
-			<!-- wp:group {"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
-			<div class="wp-block-group">
-				<!-- wp:paragraph {"style":{"color":{"text":"#A81CFF"},"typography":{"fontSize":"0.72rem","fontWeight":"800","letterSpacing":"0.1em","textTransform":"uppercase"}}} -->
-				<p class="has-text-color" style="color:#A81CFF;font-size:0.72rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase">✦ Series & Boys' Love</p>
-				<!-- /wp:paragraph -->
-				<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"1.75rem","fontWeight":"800"}}} -->
-				<h2 class="wp-block-heading" style="font-size:1.75rem;font-weight:800">Lo último en BL</h2>
-				<!-- /wp:heading -->
-			</div>
-			<!-- /wp:group -->
-
+	<!-- Seccion MAS CULTURA -->
+	<!-- wp:group {"style":{"spacing":{"margin":{"top":"48px","bottom":"48px"}}}} -->
+	<div class="wp-block-group" style="margin-top:48px;margin-bottom:48px">
+		<!-- wp:group {"className":"rf-section-header","style":{"spacing":{"margin":{"bottom":"24px"}}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
+		<div class="wp-block-group rf-section-header" style="margin-bottom:24px">
+			<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"1.5rem","fontWeight":"800"}}} -->
+			<h2 class="wp-block-heading" style="font-size:1.5rem;font-weight:800">MAS CULTURA</h2>
+			<!-- /wp:heading -->
 			<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.86rem","fontWeight":"700"}}} -->
-			<p style="font-size:0.86rem;font-weight:700"><a href="/category/bl/" style="color:#A81CFF;text-decoration:none">Ver todo →</a></p>
+			<p style="font-size:0.86rem;font-weight:700"><a href="/category/mas-cultura/" style="color:#A81CFF;text-decoration:none">Ver todo →</a></p>
 			<!-- /wp:paragraph -->
 		</div>
 		<!-- /wp:group -->
 
-		<!-- wp:query {"queryId":3,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"exclude","inherit":false}} -->
-		<div class="wp-block-query">
-			<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
-				<!-- wp:group {"className":"rf-article-card","layout":{"type":"default"}} -->
-				<div class="wp-block-group rf-article-card">
-					<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10"} /-->
-					<!-- wp:group {"style":{"spacing":{"padding":{"top":"18px","right":"20px","bottom":"20px","left":"20px"},"blockGap":"8px"}},"layout":{"type":"default"}} -->
-					<div class="wp-block-group" style="padding-top:18px;padding-right:20px;padding-bottom:20px;padding-left:20px">
-						<!-- wp:post-terms {"term":"category","className":"rf-category-pills"} /-->
-						<!-- wp:post-title {"level":3,"isLink":true,"style":{"typography":{"fontSize":"1.12rem","fontWeight":"800","lineHeight":"1.3"}}} /-->
-						<!-- wp:post-excerpt {"moreText":"","excerptLength":16,"style":{"color":{"text":"#5E5E6E"},"typography":{"fontSize":"0.88rem"}}} /-->
-						<!-- wp:post-date {"style":{"color":{"text":"#8A8899"},"typography":{"fontSize":"0.78rem","fontWeight":"500"}}} /-->
+		<!-- wp:group {"className":"rf-carousel-track","style":{"border":{"color":"rgba(168,28,255,0.3)","width":"1px"},"spacing":{"padding":{"top":"24px","bottom":"24px","left":"24px","right":"24px"}}},"layout":{"type":"default"}} -->
+		<div class="wp-block-group rf-carousel-track" style="border-color:rgba(168,28,255,0.3);border-width:1px;border-style:solid;padding-top:24px;padding-right:24px;padding-bottom:24px;padding-left:24px">
+			<!-- wp:query {"queryId":4,"query":{"perPage":6,"pages":0,"offset":4,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
+			<div class="wp-block-query">
+				<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+					<!-- wp:group {"className":"rf-article-card","layout":{"type":"default"}} -->
+					<div class="wp-block-group rf-article-card">
+						<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10"} /-->
+						<!-- wp:group {"style":{"spacing":{"padding":{"top":"18px","right":"20px","bottom":"20px","left":"20px"},"blockGap":"8px"}},"layout":{"type":"default"}} -->
+						<div class="wp-block-group" style="padding-top:18px;padding-right:20px;padding-bottom:20px;padding-left:20px">
+							<!-- wp:post-terms {"term":"category","className":"rf-category-pills"} /-->
+							<!-- wp:post-title {"level":3,"isLink":true,"style":{"typography":{"fontSize":"1.12rem","fontWeight":"800","lineHeight":"1.3"}}} /-->
+							<!-- wp:post-excerpt {"moreText":"","excerptLength":16,"style":{"color":{"text":"#5E5E6E"},"typography":{"fontSize":"0.88rem"}}} /-->
+							<!-- wp:post-date {"style":{"color":{"text":"#8A8899"},"typography":{"fontSize":"0.78rem","fontWeight":"500"}}} /-->
+						</div>
+						<!-- /wp:group -->
 					</div>
 					<!-- /wp:group -->
-				</div>
-				<!-- /wp:group -->
-			<!-- /wp:post-template -->
+				<!-- /wp:post-template -->
+			</div>
+			<!-- /wp:query -->
 		</div>
-		<!-- /wp:query -->
+		<!-- /wp:group -->
 	</div>
 	<!-- /wp:group -->
 
-	<!-- wp:group {"style":{"spacing":{"margin":{"top":"52px","bottom":"20px"}}},"layout":{"type":"constrained","contentSize":"1240px"}} -->
-	<div class="wp-block-group" style="margin-top:52px;margin-bottom:20px">
-		<!-- wp:group {"className":"rf-section-header","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
-		<div class="wp-block-group rf-section-header">
-			<!-- wp:group {"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
-			<div class="wp-block-group">
-				<!-- wp:paragraph {"style":{"color":{"text":"#A81CFF"},"typography":{"fontSize":"0.72rem","fontWeight":"800","letterSpacing":"0.1em","textTransform":"uppercase"}}} -->
-				<p class="has-text-color" style="color:#A81CFF;font-size:0.72rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase">✦ Series & Girls' Love</p>
-				<!-- /wp:paragraph -->
-				<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"1.75rem","fontWeight":"800"}}} -->
-				<h2 class="wp-block-heading" style="font-size:1.75rem;font-weight:800">Lo último en GL</h2>
-				<!-- /wp:heading -->
-			</div>
-			<!-- /wp:group -->
-
-			<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.86rem","fontWeight":"700"}}} -->
-			<p style="font-size:0.86rem;font-weight:700"><a href="/category/gl/" style="color:#A81CFF;text-decoration:none">Ver todo →</a></p>
-			<!-- /wp:paragraph -->
+	<!-- Seccion REVISTAS DIGITALES -->
+	<!-- wp:group {"style":{"spacing":{"margin":{"top":"48px","bottom":"20px"}}}} -->
+	<div class="wp-block-group" style="margin-top:48px;margin-bottom:20px">
+		<!-- wp:group {"className":"rf-section-header","style":{"spacing":{"margin":{"bottom":"24px"}}},"layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
+		<div class="wp-block-group rf-section-header" style="margin-bottom:24px">
+			<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"1.5rem","fontWeight":"800"}}} -->
+			<h2 class="wp-block-heading" style="font-size:1.5rem;font-weight:800">REVISTAS DIGITALES</h2>
+			<!-- /wp:heading -->
 		</div>
 		<!-- /wp:group -->
 
-		<!-- wp:query {"queryId":4,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"exclude","inherit":false}} -->
-		<div class="wp-block-query">
-			<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
-				<!-- wp:group {"className":"rf-article-card","layout":{"type":"default"}} -->
-				<div class="wp-block-group rf-article-card">
-					<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10"} /-->
-					<!-- wp:group {"style":{"spacing":{"padding":{"top":"18px","right":"20px","bottom":"20px","left":"20px"},"blockGap":"8px"}},"layout":{"type":"default"}} -->
-					<div class="wp-block-group" style="padding-top:18px;padding-right:20px;padding-bottom:20px;padding-left:20px">
-						<!-- wp:post-terms {"term":"category","className":"rf-category-pills"} /-->
-						<!-- wp:post-title {"level":3,"isLink":true,"style":{"typography":{"fontSize":"1.12rem","fontWeight":"800","lineHeight":"1.3"}}} /-->
-						<!-- wp:post-excerpt {"moreText":"","excerptLength":16,"style":{"color":{"text":"#5E5E6E"},"typography":{"fontSize":"0.88rem"}}} /-->
-						<!-- wp:post-date {"style":{"color":{"text":"#8A8899"},"typography":{"fontSize":"0.78rem","fontWeight":"500"}}} /-->
-					</div>
-					<!-- /wp:group -->
+		<!-- wp:columns -->
+		<div class="wp-block-columns">
+			<!-- wp:column -->
+			<div class="wp-block-column">
+				<!-- wp:image {"aspectRatio":"3/4","scale":"cover","sizeSlug":"large","linkDestination":"custom"} -->
+				<figure class="wp-block-image size-large"><a href="#"><img src="" alt="" style="aspect-ratio:3/4;object-fit:cover"/></a></figure>
+				<!-- /wp:image -->
+				<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"16px"}}}} -->
+				<div class="wp-block-buttons" style="margin-top:16px">
+					<!-- wp:button {"backgroundColor":"vivid-purple","style":{"color":{"background":"#A81CFF","text":"#ffffff"}},"fontSize":"small"} -->
+					<div class="wp-block-button has-custom-font-size has-small-font-size"><a class="wp-block-button__link has-text-color has-background" href="#" style="background-color:#A81CFF;color:#ffffff">VER EDICION</a></div>
+					<!-- /wp:button -->
 				</div>
-				<!-- /wp:group -->
-			<!-- /wp:post-template -->
-		</div>
-		<!-- /wp:query -->
-	</div>
-	<!-- /wp:group -->
-
-	<!-- wp:group {"style":{"spacing":{"margin":{"top":"52px","bottom":"20px"}}},"layout":{"type":"constrained","contentSize":"1240px"}} -->
-	<div class="wp-block-group" style="margin-top:52px;margin-bottom:20px">
-		<!-- wp:group {"className":"rf-section-header","layout":{"type":"flex","flexWrap":"wrap","justifyContent":"space-between","verticalAlignment":"bottom"}} -->
-		<div class="wp-block-group rf-section-header">
-			<!-- wp:group {"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
-			<div class="wp-block-group">
-				<!-- wp:paragraph {"style":{"color":{"text":"#A81CFF"},"typography":{"fontSize":"0.72rem","fontWeight":"800","letterSpacing":"0.1em","textTransform":"uppercase"}}} -->
-				<p class="has-text-color" style="color:#A81CFF;font-size:0.72rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase">✦ Cultura Asiática, K-Beauty & Estilo de Vida</p>
-				<!-- /wp:paragraph -->
-				<!-- wp:heading {"level":2,"style":{"typography":{"fontSize":"1.75rem","fontWeight":"800"}}} -->
-				<h2 class="wp-block-heading" style="font-size:1.75rem;font-weight:800">+Kultura</h2>
-				<!-- /wp:heading -->
+				<!-- /wp:buttons -->
 			</div>
-			<!-- /wp:group -->
+			<!-- /wp:column -->
 
-			<!-- wp:paragraph {"style":{"typography":{"fontSize":"0.86rem","fontWeight":"700"}}} -->
-			<p style="font-size:0.86rem;font-weight:700"><a href="/category/kultura/" style="color:#A81CFF;text-decoration:none">Ver todo →</a></p>
-			<!-- /wp:paragraph -->
-		</div>
-		<!-- /wp:group -->
-
-		<!-- wp:query {"queryId":5,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","author":"","search":"","exclude":[],"sticky":"exclude","inherit":false}} -->
-		<div class="wp-block-query">
-			<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
-				<!-- wp:group {"className":"rf-article-card","layout":{"type":"default"}} -->
-				<div class="wp-block-group rf-article-card">
-					<!-- wp:post-featured-image {"isLink":true,"aspectRatio":"16/10"} /-->
-					<!-- wp:group {"style":{"spacing":{"padding":{"top":"18px","right":"20px","bottom":"20px","left":"20px"},"blockGap":"8px"}},"layout":{"type":"default"}} -->
-					<div class="wp-block-group" style="padding-top:18px;padding-right:20px;padding-bottom:20px;padding-left:20px">
-						<!-- wp:post-terms {"term":"category","className":"rf-category-pills"} /-->
-						<!-- wp:post-title {"level":3,"isLink":true,"style":{"typography":{"fontSize":"1.12rem","fontWeight":"800","lineHeight":"1.3"}}} /-->
-						<!-- wp:post-excerpt {"moreText":"","excerptLength":16,"style":{"color":{"text":"#5E5E6E"},"typography":{"fontSize":"0.88rem"}}} /-->
-						<!-- wp:post-date {"style":{"color":{"text":"#8A8899"},"typography":{"fontSize":"0.78rem","fontWeight":"500"}}} /-->
-					</div>
-					<!-- /wp:group -->
+			<!-- wp:column -->
+			<div class="wp-block-column">
+				<!-- wp:image {"aspectRatio":"3/4","scale":"cover","sizeSlug":"large","linkDestination":"custom"} -->
+				<figure class="wp-block-image size-large"><a href="#"><img src="" alt="" style="aspect-ratio:3/4;object-fit:cover"/></a></figure>
+				<!-- /wp:image -->
+				<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"16px"}}}} -->
+				<div class="wp-block-buttons" style="margin-top:16px">
+					<!-- wp:button {"backgroundColor":"vivid-purple","style":{"color":{"background":"#A81CFF","text":"#ffffff"}},"fontSize":"small"} -->
+					<div class="wp-block-button has-custom-font-size has-small-font-size"><a class="wp-block-button__link has-text-color has-background" href="#" style="background-color:#A81CFF;color:#ffffff">VER EDICION</a></div>
+					<!-- /wp:button -->
 				</div>
-				<!-- /wp:group -->
-			<!-- /wp:post-template -->
+				<!-- /wp:buttons -->
+			</div>
+			<!-- /wp:column -->
+
+			<!-- wp:column -->
+			<div class="wp-block-column">
+				<!-- wp:image {"aspectRatio":"3/4","scale":"cover","sizeSlug":"large","linkDestination":"custom"} -->
+				<figure class="wp-block-image size-large"><a href="#"><img src="" alt="" style="aspect-ratio:3/4;object-fit:cover"/></a></figure>
+				<!-- /wp:image -->
+				<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"16px"}}}} -->
+				<div class="wp-block-buttons" style="margin-top:16px">
+					<!-- wp:button {"backgroundColor":"vivid-purple","style":{"color":{"background":"#A81CFF","text":"#ffffff"}},"fontSize":"small"} -->
+					<div class="wp-block-button has-custom-font-size has-small-font-size"><a class="wp-block-button__link has-text-color has-background" href="#" style="background-color:#A81CFF;color:#ffffff">VER EDICION</a></div>
+					<!-- /wp:button -->
+				</div>
+				<!-- /wp:buttons -->
+			</div>
+			<!-- /wp:column -->
+
+			<!-- wp:column -->
+			<div class="wp-block-column">
+				<!-- wp:image {"aspectRatio":"3/4","scale":"cover","sizeSlug":"large","linkDestination":"custom"} -->
+				<figure class="wp-block-image size-large"><a href="#"><img src="" alt="" style="aspect-ratio:3/4;object-fit:cover"/></a></figure>
+				<!-- /wp:image -->
+				<!-- wp:buttons {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"16px"}}}} -->
+				<div class="wp-block-buttons" style="margin-top:16px">
+					<!-- wp:button {"backgroundColor":"vivid-purple","style":{"color":{"background":"#A81CFF","text":"#ffffff"}},"fontSize":"small"} -->
+					<div class="wp-block-button has-custom-font-size has-small-font-size"><a class="wp-block-button__link has-text-color has-background" href="#" style="background-color:#A81CFF;color:#ffffff">VER EDICION</a></div>
+					<!-- /wp:button -->
+				</div>
+				<!-- /wp:buttons -->
+			</div>
+			<!-- /wp:column -->
 		</div>
-		<!-- /wp:query -->
+		<!-- /wp:columns -->
 	</div>
 	<!-- /wp:group -->
 </main>
