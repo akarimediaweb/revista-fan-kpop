@@ -6,7 +6,7 @@ Primary Branch: main
 Author: Revista Fan Editorial (Akari Media Group)
 Author URI: https://revistafankpop.com
 Description: Tema editorial minimalista y moderno para Revista Fan K-pop con paleta morada oficial (#A81CFF, #7B00E0), barra superior de degradado, micro-texto para categorías/etiquetas, diseño de artículo estilo 1kpop.cl y modo claro limpio forzado.
-Version: 2.1.2
+Version: 2.1.3
 Requires at least: 6.4
 Tested up to: 6.7
 Requires PHP: 8.0
@@ -744,4 +744,65 @@ body::before {
 .wp-block-navigation .wp-block-navigation__responsive-container-close {
   border: 1px solid #e5e5ea !important;
   border-radius: 10px !important;
+}
+
+/* ACTUALIZACIONES VERSION 2.1.3 */
+.rf-card,
+.wp-block-post {
+  border: 1px solid rgba(168, 28, 255, 0.22) !important;
+  border-radius: 16px !important;
+}
+.rf-card:hover,
+.wp-block-post:hover {
+  border-color: #A81CFF !important;
+}
+
+.rf-carousel-track .wp-block-post-template {
+  display: flex !important;
+  overflow-x: auto !important;
+  scroll-snap-type: x mandatory !important;
+  gap: 16px !important;
+  padding-bottom: 12px !important;
+}
+.rf-carousel-track .wp-block-post-template .wp-block-post {
+  flex: 0 0 280px !important;
+  scroll-snap-align: start !important;
+}
+
+.wp-block-post-terms,
+.taxonomy-category {
+  font-size: 0 !important;
+}
+.wp-block-post-terms a,
+.taxonomy-category a {
+  display: inline-block !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+  padding: 3px 9px !important;
+  border-radius: 999px !important;
+  background: rgba(168, 28, 255, 0.08) !important;
+  border: 1px solid rgba(168, 28, 255, 0.28) !important;
+  color: #7B00E0 !important;
+  margin: 0 4px 4px 0 !important;
+}
+
+.wp-block-navigation__submenu-container {
+  position: static !important;
+  width: 100% !important;
+  box-shadow: none !important;
+  border: none !important;
+  border-left: 2px solid #A81CFF !important;
+  padding-left: 14px !important;
+}
+
+.rf-share-btn svg,
+[data-rf-share] svg,
+.wp-block-buttons .wp-block-button__link svg,
+.wp-block-social-link svg,
+.wp-block-social-links svg,
+.wp-block-share-button svg {
+  width: 16px !important;
+  height: 16px !important;
 }
