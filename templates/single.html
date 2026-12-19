@@ -47,6 +47,51 @@
 
 	<!-- wp:post-content {"layout":{"type":"constrained","contentSize":"740px"}} /-->
 
+	<!-- wp:group {"className":"rf-comments-section","layout":{"type":"constrained","contentSize":"740px"}} -->
+	<div class="wp-block-group rf-comments-section">
+		<!-- wp:comments -->
+		<div class="wp-block-comments">
+			<!-- wp:comments-title {"showPostTitle":false,"showCommentsCount":true} /-->
+
+			<!-- wp:comment-template -->
+			<div class="wp-block-comment-template">
+				<!-- wp:group {"style":{"spacing":{"margin":{"bottom":"24px"},"blockGap":"16px"}},"layout":{"type":"flex","flexWrap":"nowrap"}} -->
+				<div class="wp-block-group" style="margin-bottom:24px">
+					<!-- wp:avatar {"size":40,"style":{"border":{"radius":"9999px"}}} /-->
+
+					<!-- wp:group {"style":{"spacing":{"blockGap":"4px"}},"layout":{"type":"default"}} -->
+					<div class="wp-block-group">
+						<!-- wp:group {"layout":{"type":"flex","flexWrap":"wrap","blockGap":"8px","verticalAlignment":"center"}} -->
+						<div class="wp-block-group">
+							<!-- wp:comment-author-name {"style":{"typography":{"fontWeight":"700","fontSize":"0.9rem"}}} /-->
+							<!-- wp:comment-date {"style":{"color":{"text":"#86868b"},"typography":{"fontSize":"0.78rem"}}} /-->
+						</div>
+						<!-- /wp:group -->
+
+						<!-- wp:comment-content /-->
+
+						<!-- wp:comment-reply-link {"style":{"typography":{"fontSize":"0.8rem","fontWeight":"600"}}} /-->
+					</div>
+					<!-- /wp:group -->
+				</div>
+				<!-- /wp:group -->
+			</div>
+			<!-- /wp:comment-template -->
+
+			<!-- wp:comments-pagination -->
+			<div class="wp-block-comments-pagination">
+				<!-- wp:comments-pagination-previous /-->
+				<!-- wp:comments-pagination-numbers /-->
+				<!-- wp:comments-pagination-next /-->
+			</div>
+			<!-- /wp:comments-pagination -->
+
+			<!-- wp:post-comments-form /-->
+		</div>
+		<!-- /wp:comments -->
+	</div>
+	<!-- /wp:group -->
+
 	<!-- wp:separator {"style":{"color":{"background":"#e5e5ea"},"spacing":{"margin":{"top":"48px","bottom":"28px"}}}} -->
 	<hr class="wp-block-separator has-text-color has-alpha-channel-opacity has-background" style="background-color:#e5e5ea;color:#e5e5ea;margin-top:48px;margin-bottom:28px"/>
 	<!-- /wp:separator -->
