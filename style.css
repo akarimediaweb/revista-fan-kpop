@@ -6,7 +6,7 @@ Primary Branch: main
 Author: Revista Fan Editorial (Akari Media Group)
 Author URI: https://revistafankpop.com
 Description: Tema editorial minimalista y moderno para Revista Fan K-pop con paleta morada oficial (#A81CFF, #7B00E0), barra superior de degradado, micro-texto para categorías/etiquetas, diseño de artículo estilo 1kpop.cl y modo claro limpio forzado.
-Version: 2.1.4
+Version: 2.1.6
 Requires at least: 6.4
 Tested up to: 6.7
 Requires PHP: 8.0
@@ -786,6 +786,98 @@ body::before {
   border: 1px solid rgba(168, 28, 255, 0.28) !important;
   color: #7B00E0 !important;
   margin: 0 4px 4px 0 !important;
+}
+
+.wp-block-navigation__submenu-container {
+  position: static !important;
+  width: 100% !important;
+  box-shadow: none !important;
+  border: none !important;
+  border-left: 2px solid #A81CFF !important;
+  padding-left: 14px !important;
+}
+
+.rf-share-btn svg,
+[data-rf-share] svg,
+.wp-block-buttons .wp-block-button__link svg,
+.wp-block-social-link svg,
+.wp-block-social-links svg,
+.wp-block-share-button svg {
+  width: 16px !important;
+  height: 16px !important;
+}
+
+/* ACTUALIZACIONES VERSION 2.1.6 */
+.wp-block-site-logo,
+.custom-logo-link {
+  flex-shrink: 0 !important;
+}
+.wp-block-site-logo img,
+.custom-logo {
+  height: auto !important;
+  width: auto !important;
+  max-height: 44px !important;
+  max-width: 180px !important;
+  object-fit: contain !important;
+}
+@media (max-width: 768px) {
+  .wp-block-site-logo img,
+  .custom-logo {
+    max-height: 34px !important;
+    max-width: 145px !important;
+  }
+}
+
+html,
+body {
+  background-color: #FFFFFF !important;
+  color: #111111 !important;
+}
+.rf-theme-toggle {
+  display: none !important;
+}
+
+body::before {
+  content: "" !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 3px !important;
+  background: linear-gradient(90deg, #A81CFF 0%, #7B00E0 50%, #F58BFF 100%) !important;
+  z-index: 1000000 !important;
+}
+
+.wp-block-post-terms {
+  font-size: 0 !important;
+}
+.wp-block-post-terms a {
+  display: inline-block !important;
+  font-size: 10px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase !important;
+  letter-spacing: 0.06em !important;
+  padding: 3px 9px !important;
+  border-radius: 999px !important;
+  background: rgba(168, 28, 255, 0.08) !important;
+  border: 1px solid rgba(168, 28, 255, 0.28) !important;
+  color: #7B00E0 !important;
+  margin: 0 4px 4px 0 !important;
+}
+
+.rf-carousel-track .wp-block-post-template {
+  display: flex !important;
+  overflow-x: auto !important;
+  scroll-snap-type: x mandatory !important;
+  gap: 16px !important;
+  padding-bottom: 12px !important;
+}
+.rf-carousel-track .wp-block-post-template .wp-block-post,
+.rf-carousel-track .wp-block-post-template .rf-article-card {
+  flex: 0 0 280px !important;
+  scroll-snap-align: start !important;
+  border: 1px solid #A81CFF !important;
+  border-radius: 16px !important;
 }
 
 .wp-block-navigation__submenu-container {
